@@ -39,7 +39,9 @@ overrides:
   # GHSA-3g3m-2fjr-6pw4 and GHSA-g3hv-75wg-m249 via the n8n dev packages and tooling.
   # Their parents still ask for older majors, so Dependabot cannot update these.
   'glob@>=9.0.0 <14.0.2': '^14.0.2'
-  'minimatch@<11.0.1': '^11.0.1'
+  'minimatch@<11.0.10': '^11.0.10'
+  # GHSA-w3gc-668g-rf8f via eslint (Windows command injection), fixed in 7.1.1.
+  'cross-spawn@>=7.0.0 <7.1.1': '^7.1.1'
   # GHSA-474x-hrwr-fgx4 via the AWS SDK under n8n-core: quadratic CPU on unterminated
   # stop-node tags, fixed in 5.12.0. The SDK still pins older versions exactly.
   'fast-xml-parser@<5.12.0': '^5.12.0'
