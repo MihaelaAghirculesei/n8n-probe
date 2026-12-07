@@ -65,14 +65,14 @@ importers:
         specifier: ^3.0.8
         version: 3.0.8(@types/node@22.20.7)(graphql@16.14.2)(supports-color@8.1.1)(typescript@5.9.3)(vite@8.3.5(@types/node@22.20.7)(esbuild@0.28.2)(yaml@2.9.1))
       n8n-core:
-        specifier: ^3.4.1
-        version: 3.4.1(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@8.1.1))(rollup@4.64.9)(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.3
+        version: 3.5.3(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@8.1.1))(rollup@4.64.9)(supports-color@8.1.1)(zod@3.25.76)
       n8n-nodes-probe-example:
         specifier: workspace:*
         version: link:../example-node
       n8n-workflow:
-        specifier: ^3.4.1
-        version: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.1
+        version: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       typescript:
         specifier: ~5.9.3
         version: 5.9.3
@@ -96,8 +96,8 @@ importers:
         specifier: ^22.20.7
         version: 22.20.7
       n8n-workflow:
-        specifier: ^3.4.1
-        version: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.1
+        version: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       tsup:
         specifier: ^9.0.0
         version: 9.0.0(postcss@8.5.31)(typescript@5.9.3)(yaml@2.9.1)
@@ -121,8 +121,8 @@ importers:
         specifier: ^4.1.12
         version: 4.1.12(vitest@4.1.12)
       n8n-workflow:
-        specifier: ^3.4.1
-        version: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.1
+        version: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       tsup:
         specifier: ^9.0.0
         version: 9.0.0(postcss@8.5.31)(typescript@5.9.3)(yaml@2.9.1)
@@ -145,14 +145,14 @@ importers:
         specifier: ^4.1.12
         version: 4.1.12(vitest@4.1.12)
       n8n-core:
-        specifier: ^3.4.1
-        version: 3.4.1(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(debug@4.4.3(supports-color@8.1.1))(rollup@4.64.9)(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.3
+        version: 3.5.3(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(debug@4.4.3(supports-color@8.1.1))(rollup@4.64.9)(supports-color@8.1.1)(zod@3.25.76)
       n8n-nodes-probe-example:
         specifier: workspace:*
         version: link:../../apps/example-node
       n8n-workflow:
-        specifier: ^3.4.1
-        version: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.1
+        version: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       testcontainers:
         specifier: ^12.2.2
         version: 12.2.2(bare-buffer@3.7.3)(supports-color@8.1.1)
@@ -216,8 +216,8 @@ importers:
         specifier: workspace:*
         version: link:../../apps/example-node
       n8n-workflow:
-        specifier: ^3.4.1
-        version: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.1
+        version: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       testcontainers:
         specifier: ^12.2.2
         version: 12.2.2(bare-buffer@3.7.3)(supports-color@8.1.1)
@@ -265,8 +265,8 @@ importers:
         specifier: ^4.1.12
         version: 4.1.12(vitest@4.1.12)
       n8n-workflow:
-        specifier: ^3.4.1
-        version: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.1
+        version: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       tsup:
         specifier: ^9.0.0
         version: 9.0.0(postcss@8.5.31)(typescript@5.9.3)(yaml@2.9.1)
@@ -293,8 +293,8 @@ importers:
         specifier: workspace:*
         version: link:../../apps/example-node
       n8n-workflow:
-        specifier: ^3.4.1
-        version: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+        specifier: ^3.5.1
+        version: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       tsup:
         specifier: ^9.0.0
         version: 9.0.0(postcss@8.5.31)(typescript@5.9.3)(yaml@2.9.1)
@@ -435,8 +435,8 @@ packages:
     resolution: {integrity: sha512-A9qnsy9zQ8G89vrPPlNG9d1d8QcKRGqJKqwyGgS0dclJpwy6d1EWgQLIolKPl6vcFpLoe6avLOLxr+h8ur5wpg==}
     engines: {node: '>=18.0.0'}
 
-  '@aws-sdk/types@3.975.1':
-    resolution: {integrity: sha512-7rGxUkCB2QPoQOeJmonmAICTN2zrH+fpmi1p4Iwu72lnxNaMhOgqcbpyddifnM1DBb19TWQ1u6z/XjkaFNEDWw==}
+  '@aws-sdk/types@3.975.2':
+    resolution: {integrity: sha512-i5x3rnVFwM3ILVRDwCYDEFME/ij1peaqXyS0QiQprTMlUSkjIDp/YQ54KvUkKSjowovJstHVkqafog25RzfTTg==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/util-arn-parser@3.804.0':
@@ -571,8 +571,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@cfworker/json-schema@4.1.6':
-    resolution: {integrity: sha512-YzVGTHXf4bzlyAL5KAvHYCdNbbt6zM5cYkAgxqxQPDQM6aZ4ShIIN5yJ+6q7YeonnevxT8k/LmD2tJi/jOiKkg==}
+  '@cfworker/json-schema@4.1.8':
+    resolution: {integrity: sha512-VwbbNDbsYFimYnp9xSdm37HwWj8EAomlWWdPB37wzxUF6CREMB5jXvJB2+/EwLiOVmbyotefzWekLWCwVhMM8Q==}
 
   '@changesets/apply-release-plan@8.2.0':
     resolution: {integrity: sha512-ZtItaDXkswepcTn4U8smOs66iRvsIzqhTLAe3YmMA7rgmqr2DYsIFk83PZP8mbjGRtDQS8FQLskYwle17VLA7A==}
@@ -1016,75 +1016,60 @@ packages:
     resolution: {integrity: sha512-2y8lEnhEKzgxSoALB7ibIPpUJ68YqWmvGjYO2D6Z4dAmMAr7kG9Poh6HiW1poT+okHGSr6LgsbqO8rDDH7MsSg==}
     engines: {node: '>=22'}
 
-  '@n8n/api-types@2.4.1':
-    resolution: {integrity: sha512-xOHZaz05gnvXb+m7w+RXsL4JA+mISZINtHGC4mW4XLGevqH0mKVms1uzg+V06Lzaf/9O8yY8teK5+Fes7hB2hA==}
+  '@n8n/api-types@2.5.2':
+    resolution: {integrity: sha512-Q3P8VV2iFHQByUiIicII3/4IiSAWLWOi+e4iDse3cqz+0SkJm4nWXzYaCd+vSk5j/pnmengtJUInTun2L1QWmw==}
     peerDependencies:
       zod: 3.25.76
 
-  '@n8n/backend-common@2.4.1':
-    resolution: {integrity: sha512-YgLXgjQhnLIrurvV3cV3YuSSDci4fN4UuiMJIm0zw3ginjJ2h5m0M709/xMK9pu2Atn8S+nV0ImtAPcgtjk4EQ==}
+  '@n8n/backend-common@2.5.2':
+    resolution: {integrity: sha512-063saNBqJMEQMcStDsDN+4ssjFT3/egUe1EB3Fbc12Dj2S9j+1YJBQYjHGVqEN1jEsuvzlU/DPoyayTCrXmb7A==}
 
-  '@n8n/backend-network@2.4.1':
-    resolution: {integrity: sha512-kRvwxUWNcuPMVRc4ugUpoZD1lOGw3EO87Gokcx34ZmtBVy9SZE89/uVByA1CJKYGffo/jfsG8JX2OdQA6ElIrg==}
+  '@n8n/backend-network@2.5.3':
+    resolution: {integrity: sha512-7rAmuO5XLBp1UFB+9LNYix4Lcpjq4omjnorNEdsYRdt8uNHHRj4zuNVkVmcJhzkmuUpjYy5DMdUwwdKvVa+wWA==}
 
-  '@n8n/blob-storage@2.4.1':
-    resolution: {integrity: sha512-5hyoLweX4BKmtxYiJxZeOg3WitdmNT8Ln22CD9sFJXdw83I0byGl7j4u0EKxZ4X0pyCOg26nccruCjO4BQ/XDw==}
+  '@n8n/blob-storage@2.5.3':
+    resolution: {integrity: sha512-BlgI2WfYWp5f91ksgbwd21VfzcwklrDJq9ZT38t9b1Rrx9MofUDDKWpzhPW7/WUpZnR9QQ+94UQYOhoyaoJ9YQ==}
 
-  '@n8n/client-oauth2@2.4.1':
-    resolution: {integrity: sha512-eJJd8X7R6aHjQoWNAFCHidhZVOmufL9zL/e4F+k7yWQYdT/WKc6wsjUZnqmxWh6gDVRgXL8N0BAAdzjoXJUH9g==}
+  '@n8n/client-oauth2@2.5.3':
+    resolution: {integrity: sha512-wDaWpgo6/WSEh3eIpkiOrL7NudhuKOYsDpwbz+fd6DMxqm3QBClbnWWln4Is9kclLONafAZjWJVKAHOecAnr6A==}
 
-  '@n8n/config@3.4.1':
-    resolution: {integrity: sha512-lK5ThWTBHy66vdIbQUde+UZMAmfBV8l184WbBUeNdVTLNkDacHSx313T0PCMRTYOSn3iHGJ+dj/8WDV1PsfoNg==}
+  '@n8n/config@3.5.1':
+    resolution: {integrity: sha512-brkWqdNWMwXXGE3p2KX52nSCk6P1HpNZmAqgDYhG63DiRmVdvyYAyXTHdU3zYA4Jg8utH7AhjUmRGnEcTwkuHQ==}
 
-  '@n8n/constants@0.46.0':
-    resolution: {integrity: sha512-XlrL02jQib/ZkGLFuefNABtgUAKAbnYA2J92Am/vkluXz5EC5aNiMKbUXRU9OBAAXL2XWgom6H+mpcfURn83Ow==}
+  '@n8n/constants@1.4.0':
+    resolution: {integrity: sha512-lxBJ4eBAdcyJ6kKKA79zf5cqmHgWPwo5Cp+9MigE43kAusntJCjZ1S+JF0CUKAioqVrdS/rfs/G+ki9IX7ZZug==}
 
-  '@n8n/constants@1.3.1':
-    resolution: {integrity: sha512-yQRpRifshMK2cLlxh5XNWqZ7VI0DzIQOJZk1V1nC+aCr0ye3zgqNGXUPDHfLpHixLsms7hKTnoRkD1jH0diwYg==}
+  '@n8n/decorators@2.5.2':
+    resolution: {integrity: sha512-mxPsVH11tx0HtZyDL+uBVC0KzxAen5iWOmVSlLOIDE63znjFLSiSZvt76SSfE8Pfo/z8eihoWiauO+7De5gvZQ==}
 
-  '@n8n/decorators@2.4.1':
-    resolution: {integrity: sha512-3FNteiaCrKevwB+8+pmPz05oQpzd3J1g3MGJ2GImPaVpd596DKsizwo65hDMQWjyxFk56qG35J/kJP6h0A7ReA==}
+  '@n8n/di@1.4.0':
+    resolution: {integrity: sha512-iYaPbpcc8lZ1COfwICoIvrCQ6aJyJxPhZXxngUFSIBa1XSY0XL0pR9mWfK580CCSMReixds3uq1m5K2xuodxtg==}
 
-  '@n8n/di@1.3.0':
-    resolution: {integrity: sha512-PyMsAVRGcUncuMuRt/WtZXTOoU4bFSerMoLd2s7/9V9kdGqYYjJ1XIDRyl/JEI5Cw0wKAkzCgDzbYCsj+0He2A==}
+  '@n8n/errors@1.4.0':
+    resolution: {integrity: sha512-aWh67kHcZxYEKsDlfiovQMDKqUvWo6D6s1UKGscWv12/hCKolGGsXiryoozmIkJyMh5zyw631O+xsp6ZjEa+rg==}
 
-  '@n8n/errors@0.17.0':
-    resolution: {integrity: sha512-AUSwsvbAWoII8Jkb2zhhbB7dxYoPgIynynccAcGe4abJ23jkXl5xMuyr7qFEl8PalVv1RjKEICGFAUsD4MsmBw==}
+  '@n8n/expression-runtime@1.5.1':
+    resolution: {integrity: sha512-1TismFIVGXriWUSPKPi1QmPA7fFacCPBEodNuFPo0AsmfR2sKKoYw788PLF02kAZWmebwGhotlquC/LD+eA5wA==}
 
-  '@n8n/errors@1.3.0':
-    resolution: {integrity: sha512-CVLVTiRw+GDMHkf5ut6w/srX9g1/9W6R6QP8zW9zW0ptvY7RqEBIrJmxgYzTkFlfJWauye6PWhJmHtORfCgP1g==}
-
-  '@n8n/expression-runtime@0.41.1':
-    resolution: {integrity: sha512-ZIDQCIKzDC9gA8+WA3U39jdp/heYdO3ZeOUP/dpOHUBZ9xE5X3tSn9oKg/XpHVB6Bbe3VDiQzpcSY7UqAVW7eg==}
-
-  '@n8n/expression-runtime@1.4.1':
-    resolution: {integrity: sha512-IxsUQIzEt4qoYwJHp1yzYyKAZul1B7C2zY9zXsQiutKo/nduwRMRAnfUhTjRfgJG2b9LoFV1XrYSCDGQv8xJUw==}
-
-  '@n8n/inbound-auth@1.4.1':
-    resolution: {integrity: sha512-wfI2cGHqpwZwDccj7wy2cGr/LQdUPMNxzKcJj2vt7jwCIaoPvzww2XuWfCRMzkRiFJs2I6CtkBDV35aelce9kA==}
+  '@n8n/inbound-auth@1.5.1':
+    resolution: {integrity: sha512-Agw2vrEk3X/ZuKB0hj0l3kGgfq6EOTIOLHIK62wCzLLy5pct19i3N/4ckmaryTcJFiADF7i3gRrZY6yHZKtEEQ==}
     peerDependencies:
       zod: 3.25.76
 
-  '@n8n/permissions@1.4.1':
-    resolution: {integrity: sha512-Z6wDPZZbIjmPXkP9WD6A5pF5S/lSDqtsXnKXSpoNIfv5g7mC0FBVMrFpr52CCKLXOG3Tp4L6qSGbpTcMq9lryQ==}
+  '@n8n/permissions@1.5.0':
+    resolution: {integrity: sha512-ibv41rGnjz0iR8O32sHZfT6Ucu0I+bOa9qh5Sr5cSlG26rHvNfV4pZPV6eweRGtO8EYkOOf+M/Oz13hjrGZA3g==}
 
-  '@n8n/tournament@1.17.0':
-    resolution: {integrity: sha512-s2rnh+LV+3gA/9ZJkMZy7VNZzFcImsgjuybpRnUwjqGYqLe7YfMiqhVst1FrfjVDJa97j3hPgx4QcQ8a3VJJaw==}
+  '@n8n/tournament@2.5.0':
+    resolution: {integrity: sha512-RIBsDp0EjafNdbPERu3zBOdtlx69cIDfxhnzVbKi15mgTO5tzeuyohN656xFu3hR1sZ016EQ861WvaPZK4mwlA==}
 
-  '@n8n/tournament@2.4.0':
-    resolution: {integrity: sha512-gzTTz1tPDXjZjAyqhLeSNdCRfL0qAJw2Nu8kQOTP+rL5mBETyXBRHq7a+PYrTsDdeBgPHQ1WjXoIlUKPLGHkxQ==}
+  '@n8n/utils@2.5.0':
+    resolution: {integrity: sha512-gh5Aslqf/Vh4/pCHR6C6YkuHNw4hV4TeZT7wgnZx9MaeWdwkcNgdd/xF3arleBD9bAQ+gTIeHhdfNDA/M5wl1g==}
 
-  '@n8n/utils@1.57.0':
-    resolution: {integrity: sha512-GwJ1pjQHxzfOBzQUiPesQsjSUD8JemKT7JKkp657s8WPqpcy5gIwpJtQZxkuk1XIkvc99+zYL0ohqsgn8k34VQ==}
+  '@n8n/workflow-engine-check@0.4.1':
+    resolution: {integrity: sha512-CRMGq+hpfP9hcB7t0QTBDMLK4KHyXlN2zDLiRKtBHqjqrHBJgmrf45kBb+2282ekbEHAs194LsPUhudXR9DtbQ==}
 
-  '@n8n/utils@2.4.1':
-    resolution: {integrity: sha512-l168ZoYc6iQGEECjfQ9AWm07/eeDpor/15eDfl1R5Cm9b3etw/5HYvwMU2syPnOOBxaWT8d2hvom93b/vodvqQ==}
-
-  '@n8n/workflow-engine-check@0.3.1':
-    resolution: {integrity: sha512-ilYKMaAIx2ucMwEib0NIuAyI1CiO7IbtAxF0zfSYWiCnyu9d9WQBhxhi32b+7KOdXMzUo9qbzY6zeym0rPjAAw==}
-
-  '@n8n/workflow-sdk@1.4.1':
-    resolution: {integrity: sha512-dBBPNHq6X9gZER7qOWQ+GWTVveU6P1Xy8Bk2aVhH1T60DFJBdqb4luinnyQQPC61FpLzXZVYGzjQMInswfwYNw==}
+  '@n8n/workflow-sdk@1.5.1':
+    resolution: {integrity: sha512-REVJPYbIPQRtFeGuEMFH8EEyuZMxxEItnmu6cnPBQY+swAysjISmCf1C7mlsmvDPZCoZWYccsBrqTeWbeIiYUA==}
     hasBin: true
 
   '@n8n_io/ai-assistant-sdk@1.27.0':
@@ -1844,8 +1829,8 @@ packages:
     resolution: {integrity: sha512-4MVTthk6C/1oQFjbVIfygHyNkx2YGbwNLml0kJji0vjJXy6ZNls9zdIp0FTBTi4e3189IcSc5OXD4qcJdmEeKA==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/node-cpu-profiler@2.4.4':
-    resolution: {integrity: sha512-FaYbFWxEyTTVqXLJccokJCkwx2cTuvTiRaM9kA+O4HbZVT49xYXqSV9cNLI5UqJhgdHiZDhelBd5LB4wj7IIRA==}
+  '@sentry/node-cpu-profiler@2.4.6':
+    resolution: {integrity: sha512-2IH068hTT1enda2vS30DFxVjLA69RBYSGyZNlxDgn6X0Ls8w+xB2LsQ3F4cGGgjf+lgvYeOECs48JEJt2AdThg==}
     engines: {node: '>=18'}
 
   '@sentry/node-native-stacktrace@0.5.2':
@@ -1882,12 +1867,12 @@ packages:
     resolution: {integrity: sha512-Y1XfSefHIOub9762qm3ShafdlEE/Va8h3kLUeMq765fNeWeNLcOP2YUPr86H1SlyGwZTOqQ67RlBZPZ3k9Djgg==}
     engines: {node: '>=18.0.0'}
 
-  '@smithy/core@3.41.1':
-    resolution: {integrity: sha512-24LyiHSY0R/MLcbTylurWXU6Uy4lzI6KJgsdzxkNnjT9/OLWc2zGPb/3k5AM1f0vcgCGrExanUG339t+TBiIrA==}
+  '@smithy/core@3.42.0':
+    resolution: {integrity: sha512-qyh3zXvxCWOLWa6cyQEsyEDDIwUoBExz6cp5Aj2LOwbO3mgrFB8POL0wggbCXRrUt7gRDkgmVH3w2TP/UBiuFA==}
     engines: {node: '>=18.0.0'}
 
-  '@smithy/credential-provider-imds@4.5.2':
-    resolution: {integrity: sha512-A9uSdn72ozbRUSit0eib0TW7nXuNPlaeM0zcGkJ+nE6tFcSDbnmtwoxbTCFBukVQcszDAyvsd7+rTduPTXpygg==}
+  '@smithy/credential-provider-imds@4.6.0':
+    resolution: {integrity: sha512-cqIzl6UkKl2O/KvGhO0Ebgq72POAsYp6n65n5Zh2CtCCcCaMsaG0D8f58j0uI/M7YlYn9Lplc6e/jtQzCc/bOA==}
     engines: {node: '>=18.0.0'}
 
   '@smithy/eventstream-serde-browser@4.5.2':
@@ -1974,16 +1959,16 @@ packages:
     resolution: {integrity: sha512-XsIDj5gVG4YRxGS4n4TiBDAogPWRHXKZyor6JW/sEuaa/7BvKADe9j45jI2dPYCnYbKkLBmbZ4qN9ns0sH+kMQ==}
     engines: {node: '>=18.0.0'}
 
-  '@smithy/signature-v4@5.7.5':
-    resolution: {integrity: sha512-WPjdr5oWOk1LArpI4pavu+fSo+/evi0Re1olxGvqwuZopd4gYR1UGCi+Soyn/IjmafqbWs+ZC+3AKxJS3ZpwUg==}
+  '@smithy/signature-v4@5.7.6':
+    resolution: {integrity: sha512-pUD4rYByPT0JzealoFbIO5XkyeJxYjrXCjMAdKL16pOKH4aVIY3PnD3RUfWrHv0/NLxQDV4r/uS6RVDdB3sANw==}
     engines: {node: '>=18.0.0'}
 
   '@smithy/smithy-client@4.15.2':
     resolution: {integrity: sha512-qweA7dHwcWmq8IN2mIGo7nAfeji1nwWBra+P3nz4R8W8yoQYE6Iy2bN33I0W3d50MN/V5EiDY/nElr4EHITsrg==}
     engines: {node: '>=18.0.0'}
 
-  '@smithy/types@4.20.0':
-    resolution: {integrity: sha512-lCA6QG22dPk9ecHbv91jDQZsmtPUjdS1aE2Il6NNPqe7DrYc0dZQi6DhcESk2KYXH2sp5xbAcGdYMZDFnuzA2A==}
+  '@smithy/types@4.21.0':
+    resolution: {integrity: sha512-4zXqqxCPZFUQ5ByaqaCrMCiaKo2aJ7df05sVEy+hdWMtDzNXIkPoy8S0ZpgYZSrBAii/3YtLAAkfq92lNeEd0g==}
     engines: {node: '>=18.0.0'}
 
   '@smithy/url-parser@4.5.2':
@@ -2936,6 +2921,10 @@ packages:
     resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
     engines: {node: 18 || 20 || >=22}
 
+  glob@14.0.7:
+    resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
+    engines: {node: 18 || 20 || >=22}
+
   gopd@1.2.0:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
     engines: {node: '>= 0.4'}
@@ -3141,8 +3130,8 @@ packages:
   json-stable-stringify-without-jsonify@1.0.1:
     resolution: {integrity: sha512-Bdboy+l7tA3OGW6FjyFHWkP5LuByj1Tk33Ljyq0axyzdk9//JSi2u3fP1QSmd1KNwq6VOKYGlAu87CisVir6Pw==}
 
-  json-with-bigint@3.5.12:
-    resolution: {integrity: sha512-uwbF/wSSuOgC7qqlq27Xp5B6a2MHVug3t0idZdTqu0JnlFvgJuH7ju+KAk/J06C7GfhoYy2gnb9wz2INqcne7w==}
+  json-with-bigint@3.5.13:
+    resolution: {integrity: sha512-kNq8c0VHwiWTX8JjrEWtav+XbzVp4Du/Oiv5gYoz43fU9f42FNi8JXpNnqC+FHfu54VSxsfrJ+1ObKcQ2r5DGQ==}
 
   jsonc-parser@3.3.1:
     resolution: {integrity: sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==}
@@ -3170,15 +3159,18 @@ packages:
   kuler@2.0.0:
     resolution: {integrity: sha512-Xq9nH7KlWZmXAtodXDDRE7vs6DU1gTU8zYDHDiWLSip45Egwq3plLHzPn27NgvzL2r1LMPC1vdqh98sQxtqj4A==}
 
-  langsmith@0.14.0:
-    resolution: {integrity: sha512-GpOpjx2rfsfKD6A4nnWfG9kxYbLlx9//catR1eCUwW/nMQxj4Mq2OQL7NJO9MQ5ZcGnvgsnUZdxBZLd2JJC1qA==}
+  langsmith@0.14.5:
+    resolution: {integrity: sha512-XxE/u34b9lzsOzQw79BN2AMkUa6r1PlPsvPRgeLIHPwzto0ogWv4IKPcW1NtTVNKxLSwtJawbBy45znt/Gs9lw==}
     peerDependencies:
+      '@modelcontextprotocol/sdk': '*'
       '@opentelemetry/api': '*'
       '@opentelemetry/exporter-trace-otlp-proto': '*'
       '@opentelemetry/sdk-trace-base': '*'
       openai: '*'
       ws: '>=7'
     peerDependenciesMeta:
+      '@modelcontextprotocol/sdk':
+        optional: true
       '@opentelemetry/api':
         optional: true
       '@opentelemetry/exporter-trace-otlp-proto':
@@ -3331,8 +3323,8 @@ packages:
   long@5.3.2:
     resolution: {integrity: sha512-mNAgZ1GmyNhD7AuqnTG3/VQ26o760+ZYBPKjPvugO8+nLbYfX6TVpJPseBvopbdY+qpZ/lKUnmEc1LeZYS3QAA==}
 
-  lru-cache@11.5.3:
-    resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
+  lru-cache@11.5.4:
+    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
     engines: {node: 20 || >=22}
 
   lru-cache@9.1.2:
@@ -3446,19 +3438,14 @@ packages:
   mz@2.7.0:
     resolution: {integrity: sha512-z81GNO7nnYMEhrGh9LeymoE4+Yr0Wn5McHIZMK5cfQCl+NDX08sCZgUc9/6MHni9IWuFLm1Z3HTCXu2z9fN62Q==}
 
-  n8n-core@3.4.1:
-    resolution: {integrity: sha512-Nl6+O3yhowH9wtaunhjr+NGJzbd+f4JRAtkiXDD5QDS2JkfROP+M63Og8llcMF9dpZ+bATHSqBJ4A5He978COQ==}
+  n8n-core@3.5.3:
+    resolution: {integrity: sha512-Ni6fHK5gsoOWBBJl6KPqlhjWgnIA64ZzTitrd4H3RuHCnsBqnhsw1HDxAZJ4yoJjT5syJ29Q6lofGrtwbwwbyw==}
     hasBin: true
     peerDependencies:
       zod: 3.25.76
 
-  n8n-workflow@2.50.1:
-    resolution: {integrity: sha512-cAOiAN1kmmwqzqSFVq6CwVE1Rri8omHmeoUcmaRR42ZmG/rw4XJRfoc46isG62vyaPr4wM45O3uDV96A2Cg/Dg==}
-    peerDependencies:
-      zod: 3.25.76
-
-  n8n-workflow@3.4.1:
-    resolution: {integrity: sha512-zpE7GiB28bkTzyk0aemXpUkXpUuAP0Gyd+8FGsjz9vQ6KUiO0IIcvogf0hyficEIHHWJKREslY0BcY3iVzWk8A==}
+  n8n-workflow@3.5.1:
+    resolution: {integrity: sha512-pxdaCqRwQUPrRGTDsDiHUhPLUdZXsBOR6Cdn7VaXtHzl4iiu8Q61GDLzU1qD0azZS+YKtOfTwKeKN69Iule87A==}
     peerDependencies:
       zod: 3.25.76
 
@@ -3586,6 +3573,10 @@ packages:
 
   path-scurry@3.0.0:
     resolution: {integrity: sha512-1pTbQqH1wIwMi/eleQ5leFTTCkzFsPcgXNjwOA8YGGW/W4/kHT3dssE7Z6NH+zuqNLOzOB0uaD61yl7cAcVhgg==}
+    engines: {node: 18 || 20 || >=22}
+
+  path-scurry@3.0.3:
+    resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
     engines: {node: 18 || 20 || >=22}
 
   path-to-regexp@6.3.0:
@@ -4128,8 +4119,8 @@ packages:
   undici-types@7.24.6:
     resolution: {integrity: sha512-WRNW+sJgj5OBN4/0JpHFqtqzhpbnV0GuB+OozA9gCL7a993SmU+1JBZCzLNxYsbMfIeDL+lTsphD5jN5N+n0zg==}
 
-  undici@7.30.2:
-    resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   undici@8.13.0:
@@ -4361,20 +4352,20 @@ snapshots:
   '@aws-crypto/crc32@5.2.0':
     dependencies:
       '@aws-crypto/util': 5.2.0
-      '@aws-sdk/types': 3.975.1
+      '@aws-sdk/types': 3.975.2
       tslib: 2.9.1
 
   '@aws-crypto/crc32c@5.2.0':
     dependencies:
       '@aws-crypto/util': 5.2.0
-      '@aws-sdk/types': 3.975.1
+      '@aws-sdk/types': 3.975.2
       tslib: 2.9.1
 
   '@aws-crypto/sha1-browser@5.2.0':
     dependencies:
       '@aws-crypto/supports-web-crypto': 5.2.0
       '@aws-crypto/util': 5.2.0
-      '@aws-sdk/types': 3.975.1
+      '@aws-sdk/types': 3.975.2
       '@aws-sdk/util-locate-window': 3.965.10
       '@smithy/util-utf8': 2.3.0
       tslib: 2.9.1
@@ -4384,7 +4375,7 @@ snapshots:
       '@aws-crypto/sha256-js': 5.2.0
       '@aws-crypto/supports-web-crypto': 5.2.0
       '@aws-crypto/util': 5.2.0
-      '@aws-sdk/types': 3.975.1
+      '@aws-sdk/types': 3.975.2
       '@aws-sdk/util-locate-window': 3.965.10
       '@smithy/util-utf8': 2.3.0
       tslib: 2.9.1
@@ -4392,7 +4383,7 @@ snapshots:
   '@aws-crypto/sha256-js@5.2.0':
     dependencies:
       '@aws-crypto/util': 5.2.0
-      '@aws-sdk/types': 3.975.1
+      '@aws-sdk/types': 3.975.2
       tslib: 2.9.1
 
   '@aws-crypto/supports-web-crypto@5.2.0':
@@ -4401,7 +4392,7 @@ snapshots:
 
   '@aws-crypto/util@5.2.0':
     dependencies:
-      '@aws-sdk/types': 3.975.1
+      '@aws-sdk/types': 3.975.2
       '@smithy/util-utf8': 2.3.0
       tslib: 2.9.1
 
@@ -4430,7 +4421,7 @@ snapshots:
       '@aws-sdk/util-user-agent-node': 3.808.0
       '@aws-sdk/xml-builder': 3.804.0
       '@smithy/config-resolver': 4.7.2
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       '@smithy/eventstream-serde-browser': 4.5.2
       '@smithy/eventstream-serde-config-resolver': 4.6.2
       '@smithy/eventstream-serde-node': 4.5.2
@@ -4449,7 +4440,7 @@ snapshots:
       '@smithy/node-http-handler': 4.14.2
       '@smithy/protocol-http': 5.6.2
       '@smithy/smithy-client': 4.15.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/url-parser': 4.5.2
       '@smithy/util-base64': 4.6.2
       '@smithy/util-body-length-browser': 4.5.2
@@ -4481,7 +4472,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.804.0
       '@aws-sdk/util-user-agent-node': 3.808.0
       '@smithy/config-resolver': 4.7.2
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/hash-node': 4.5.2
       '@smithy/invalid-dependency': 4.5.2
@@ -4494,7 +4485,7 @@ snapshots:
       '@smithy/node-http-handler': 4.14.2
       '@smithy/protocol-http': 5.6.2
       '@smithy/smithy-client': 4.15.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/url-parser': 4.5.2
       '@smithy/util-base64': 4.6.2
       '@smithy/util-body-length-browser': 4.5.2
@@ -4512,13 +4503,13 @@ snapshots:
   '@aws-sdk/core@3.808.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       '@smithy/node-config-provider': 4.6.2
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.6.2
-      '@smithy/signature-v4': 5.7.5
+      '@smithy/signature-v4': 5.7.6
       '@smithy/smithy-client': 4.15.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/util-middleware': 4.5.2
       fast-xml-parser: 5.12.1
       tslib: 2.9.1
@@ -4528,7 +4519,7 @@ snapshots:
       '@aws-sdk/core': 3.808.0
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/credential-provider-http@3.808.0':
@@ -4540,7 +4531,7 @@ snapshots:
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.6.2
       '@smithy/smithy-client': 4.15.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/util-stream': 4.8.2
       tslib: 2.9.1
 
@@ -4554,10 +4545,10 @@ snapshots:
       '@aws-sdk/credential-provider-web-identity': 3.808.0
       '@aws-sdk/nested-clients': 3.808.0
       '@aws-sdk/types': 3.804.0
-      '@smithy/credential-provider-imds': 4.5.2
+      '@smithy/credential-provider-imds': 4.6.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.7.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - aws-crt
@@ -4571,10 +4562,10 @@ snapshots:
       '@aws-sdk/credential-provider-sso': 3.808.0
       '@aws-sdk/credential-provider-web-identity': 3.808.0
       '@aws-sdk/types': 3.804.0
-      '@smithy/credential-provider-imds': 4.5.2
+      '@smithy/credential-provider-imds': 4.6.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.7.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - aws-crt
@@ -4585,7 +4576,7 @@ snapshots:
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.7.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/credential-provider-sso@3.808.0':
@@ -4596,7 +4587,7 @@ snapshots:
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.7.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - aws-crt
@@ -4607,7 +4598,7 @@ snapshots:
       '@aws-sdk/nested-clients': 3.808.0
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - aws-crt
@@ -4618,7 +4609,7 @@ snapshots:
       '@aws-sdk/util-arn-parser': 3.804.0
       '@smithy/node-config-provider': 4.6.2
       '@smithy/protocol-http': 5.6.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/util-config-provider': 4.5.2
       tslib: 2.9.1
 
@@ -4626,7 +4617,7 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.804.0
       '@smithy/protocol-http': 5.6.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/middleware-flexible-checksums@3.808.0':
@@ -4639,7 +4630,7 @@ snapshots:
       '@smithy/is-array-buffer': 4.5.2
       '@smithy/node-config-provider': 4.6.2
       '@smithy/protocol-http': 5.6.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/util-middleware': 4.5.2
       '@smithy/util-stream': 4.8.2
       '@smithy/util-utf8': 4.5.2
@@ -4649,26 +4640,26 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.804.0
       '@smithy/protocol-http': 5.6.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/middleware-location-constraint@3.804.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/middleware-logger@3.804.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/middleware-recursion-detection@3.804.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
       '@smithy/protocol-http': 5.6.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/middleware-sdk-s3@3.808.0':
@@ -4676,12 +4667,12 @@ snapshots:
       '@aws-sdk/core': 3.808.0
       '@aws-sdk/types': 3.804.0
       '@aws-sdk/util-arn-parser': 3.804.0
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       '@smithy/node-config-provider': 4.6.2
       '@smithy/protocol-http': 5.6.2
-      '@smithy/signature-v4': 5.7.5
+      '@smithy/signature-v4': 5.7.6
       '@smithy/smithy-client': 4.15.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/util-config-provider': 4.5.2
       '@smithy/util-middleware': 4.5.2
       '@smithy/util-stream': 4.8.2
@@ -4691,7 +4682,7 @@ snapshots:
   '@aws-sdk/middleware-ssec@3.804.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/middleware-user-agent@3.808.0':
@@ -4699,9 +4690,9 @@ snapshots:
       '@aws-sdk/core': 3.808.0
       '@aws-sdk/types': 3.804.0
       '@aws-sdk/util-endpoints': 3.808.0
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       '@smithy/protocol-http': 5.6.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/nested-clients@3.808.0':
@@ -4719,7 +4710,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.804.0
       '@aws-sdk/util-user-agent-node': 3.808.0
       '@smithy/config-resolver': 4.7.2
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/hash-node': 4.5.2
       '@smithy/invalid-dependency': 4.5.2
@@ -4732,7 +4723,7 @@ snapshots:
       '@smithy/node-http-handler': 4.14.2
       '@smithy/protocol-http': 5.6.2
       '@smithy/smithy-client': 4.15.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/url-parser': 4.5.2
       '@smithy/util-base64': 4.6.2
       '@smithy/util-body-length-browser': 4.5.2
@@ -4751,7 +4742,7 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.804.0
       '@smithy/node-config-provider': 4.6.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/util-config-provider': 4.5.2
       '@smithy/util-middleware': 4.5.2
       tslib: 2.9.1
@@ -4761,8 +4752,8 @@ snapshots:
       '@aws-sdk/middleware-sdk-s3': 3.808.0
       '@aws-sdk/types': 3.804.0
       '@smithy/protocol-http': 5.6.2
-      '@smithy/signature-v4': 5.7.5
-      '@smithy/types': 4.20.0
+      '@smithy/signature-v4': 5.7.6
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/token-providers@3.808.0':
@@ -4771,19 +4762,19 @@ snapshots:
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.7.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - aws-crt
 
   '@aws-sdk/types@3.804.0':
     dependencies:
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/types@3.975.1':
+  '@aws-sdk/types@3.975.2':
     dependencies:
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/util-arn-parser@3.804.0':
@@ -4793,7 +4784,7 @@ snapshots:
   '@aws-sdk/util-endpoints@3.808.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       '@smithy/util-endpoints': 3.7.2
       tslib: 2.9.1
 
@@ -4804,7 +4795,7 @@ snapshots:
   '@aws-sdk/util-user-agent-browser@3.804.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       bowser: 2.15.1
       tslib: 2.9.1
 
@@ -4813,12 +4804,12 @@ snapshots:
       '@aws-sdk/middleware-user-agent': 3.808.0
       '@aws-sdk/types': 3.804.0
       '@smithy/node-config-provider': 4.6.2
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@aws-sdk/xml-builder@3.804.0':
     dependencies:
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@azure/abort-controller@2.2.0':
@@ -4994,7 +4985,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cfworker/json-schema@4.1.6': {}
+  '@cfworker/json-schema@4.1.8': {}
 
   '@changesets/apply-release-plan@8.2.0':
     dependencies:
@@ -5375,14 +5366,15 @@ snapshots:
 
   '@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))':
     dependencies:
-      '@cfworker/json-schema': 4.1.6
+      '@cfworker/json-schema': 4.1.8
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.14.0(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))
+      langsmith: 0.14.5(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))
       mustache: 4.2.0
       p-queue: 6.6.2
       zod: 4.6.7
     transitivePeerDependencies:
+      - '@modelcontextprotocol/sdk'
       - '@opentelemetry/api'
       - '@opentelemetry/exporter-trace-otlp-proto'
       - '@opentelemetry/sdk-trace-base'
@@ -5391,14 +5383,15 @@ snapshots:
 
   '@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))':
     dependencies:
-      '@cfworker/json-schema': 4.1.6
+      '@cfworker/json-schema': 4.1.8
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.14.0(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))
+      langsmith: 0.14.5(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))
       mustache: 4.2.0
       p-queue: 6.6.2
       zod: 4.6.7
     transitivePeerDependencies:
+      - '@modelcontextprotocol/sdk'
       - '@opentelemetry/api'
       - '@opentelemetry/exporter-trace-otlp-proto'
       - '@opentelemetry/sdk-trace-base'
@@ -5455,14 +5448,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@n8n/api-types@2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
+  '@n8n/api-types@2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 7.3.4(zod@3.25.76)
-      '@n8n/inbound-auth': 1.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/permissions': 1.4.1
-      '@n8n/utils': 2.4.1
+      '@n8n/inbound-auth': 1.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/permissions': 1.5.0
+      '@n8n/utils': 2.5.0
       '@n8n_io/ai-assistant-sdk': 1.27.0
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       validator: 13.15.26
       xss: 1.0.15
       zod: 3.25.76
@@ -5470,18 +5463,18 @@ snapshots:
       - debug
       - supports-color
 
-  '@n8n/backend-common@2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
+  '@n8n/backend-common@2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
     dependencies:
-      '@n8n/config': 3.4.1
-      '@n8n/constants': 1.3.1
-      '@n8n/decorators': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/di': 1.3.0
-      '@n8n/errors': 1.3.0
-      '@n8n/utils': 2.4.1
+      '@n8n/config': 3.5.1
+      '@n8n/constants': 1.4.0
+      '@n8n/decorators': 2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/di': 1.4.0
+      '@n8n/errors': 1.4.0
+      '@n8n/utils': 2.5.0
       callsites: 3.1.0
       flatted: 3.4.2
       logform: 2.6.1
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       picocolors: 1.0.1
       stream-json: 1.9.1
       winston: 3.14.2
@@ -5491,100 +5484,94 @@ snapshots:
       - supports-color
       - zod
 
-  '@n8n/backend-network@2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@n8n/backend-network@2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@n8n/backend-common': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/config': 3.4.1
-      '@n8n/constants': 1.3.1
-      '@n8n/di': 1.3.0
-      '@n8n/errors': 1.3.0
-      '@n8n/utils': 2.4.1
+      '@n8n/backend-common': 2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/config': 3.5.1
+      '@n8n/constants': 1.4.0
+      '@n8n/di': 1.4.0
+      '@n8n/errors': 1.4.0
+      '@n8n/utils': 2.5.0
       axios: 1.20.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       cache-manager: 5.2.3
       form-data: 4.0.6
       http-proxy-agent: 7.0.2(supports-color@8.1.1)
       https-proxy-agent: 7.0.6(supports-color@8.1.1)
       iconv-lite: 0.6.3
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       proxy-from-env: 1.1.0
       qs: 6.16.0
-      undici: 7.30.2
+      undici: 7.30.5
       zod: 3.25.76
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@n8n/blob-storage@2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@n8n/blob-storage@2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@aws-sdk/client-s3': 3.808.0
       '@azure/identity': 4.13.0(supports-color@8.1.1)
       '@azure/storage-blob': 12.34.0(supports-color@8.1.1)
-      '@n8n/backend-common': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/backend-network': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@n8n/config': 3.4.1
-      '@n8n/di': 1.3.0
-      '@n8n/errors': 1.3.0
-      '@n8n/utils': 2.4.1
+      '@n8n/backend-common': 2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/backend-network': 2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/config': 3.5.1
+      '@n8n/di': 1.4.0
+      '@n8n/errors': 1.4.0
+      '@n8n/utils': 2.5.0
       lodash: 4.18.1
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       zod: 3.25.76
     transitivePeerDependencies:
       - aws-crt
       - debug
       - supports-color
 
-  '@n8n/client-oauth2@2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@n8n/client-oauth2@2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@n8n/backend-network': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@n8n/utils': 2.4.1
+      '@n8n/backend-network': 2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/utils': 2.5.0
       axios: 1.20.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@n8n/config@3.4.1':
+  '@n8n/config@3.5.1':
     dependencies:
-      '@n8n/constants': 1.3.1
-      '@n8n/di': 1.3.0
+      '@n8n/constants': 1.4.0
+      '@n8n/di': 1.4.0
       reflect-metadata: 0.2.2
       zod: 3.25.76
 
-  '@n8n/constants@0.46.0': {}
+  '@n8n/constants@1.4.0': {}
 
-  '@n8n/constants@1.3.1': {}
-
-  '@n8n/decorators@2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
+  '@n8n/decorators@2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
     dependencies:
-      '@n8n/api-types': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/constants': 1.3.1
-      '@n8n/di': 1.3.0
-      '@n8n/errors': 1.3.0
-      '@n8n/permissions': 1.4.1
+      '@n8n/api-types': 2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/constants': 1.4.0
+      '@n8n/di': 1.4.0
+      '@n8n/errors': 1.4.0
+      '@n8n/permissions': 1.5.0
       lodash: 4.18.1
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
     transitivePeerDependencies:
       - debug
       - supports-color
       - zod
 
-  '@n8n/di@1.3.0':
+  '@n8n/di@1.4.0':
     dependencies:
       reflect-metadata: 0.2.2
 
-  '@n8n/errors@0.17.0':
+  '@n8n/errors@1.4.0':
     dependencies:
       callsites: 3.1.0
 
-  '@n8n/errors@1.3.0':
-    dependencies:
-      callsites: 3.1.0
-
-  '@n8n/expression-runtime@0.41.1':
+  '@n8n/expression-runtime@1.5.1':
     dependencies:
       '@jitl/quickjs-wasmfile-release-sync': 0.32.0
-      '@n8n/errors': 0.17.0
-      '@n8n/tournament': 1.17.0
-      '@n8n/utils': 1.57.0
+      '@n8n/errors': 1.4.0
+      '@n8n/tournament': 2.5.0
+      '@n8n/utils': 2.5.0
       isolated-vm: 7.0.2
       jmespath: 0.16.0
       js-base64: 3.7.8
@@ -5597,81 +5584,50 @@ snapshots:
       transliteration: 2.3.5
       zod: 3.25.76
 
-  '@n8n/expression-runtime@1.4.1':
+  '@n8n/inbound-auth@1.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
     dependencies:
-      '@jitl/quickjs-wasmfile-release-sync': 0.32.0
-      '@n8n/errors': 1.3.0
-      '@n8n/tournament': 2.4.0
-      '@n8n/utils': 2.4.1
-      isolated-vm: 7.0.2
-      jmespath: 0.16.0
-      js-base64: 3.7.8
-      jssha: 3.3.1
-      lodash: 4.18.1
-      luxon: 3.7.2
-      md5: 2.3.0
-      quickjs-emscripten-core: 0.32.0
-      title-case: 3.0.3
-      transliteration: 2.3.5
-      zod: 3.25.76
-
-  '@n8n/inbound-auth@1.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
-    dependencies:
-      '@n8n/errors': 1.3.0
-      '@n8n/permissions': 1.4.1
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/errors': 1.4.0
+      '@n8n/permissions': 1.5.0
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       zod: 3.25.76
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@n8n/permissions@1.4.1':
+  '@n8n/permissions@1.5.0':
     dependencies:
       zod: 3.25.76
 
-  '@n8n/tournament@1.17.0':
+  '@n8n/tournament@2.5.0':
     dependencies:
       ast-types: 0.16.3
       esprima-next: 5.8.4
       recast: 0.22.0
 
-  '@n8n/tournament@2.4.0':
+  '@n8n/utils@2.5.0':
     dependencies:
-      ast-types: 0.16.3
-      esprima-next: 5.8.4
-      recast: 0.22.0
-
-  '@n8n/utils@1.57.0':
-    dependencies:
-      '@n8n/constants': 0.46.0
+      '@n8n/constants': 1.4.0
       jssha: 3.3.1
       nanoid: 3.3.18
       semver: 7.7.3
 
-  '@n8n/utils@2.4.1':
+  '@n8n/workflow-engine-check@0.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
     dependencies:
-      '@n8n/constants': 1.3.1
-      jssha: 3.3.1
-      nanoid: 3.3.18
-      semver: 7.7.3
-
-  '@n8n/workflow-engine-check@0.3.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)':
-    dependencies:
-      n8n-workflow: 2.50.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
     transitivePeerDependencies:
       - debug
       - supports-color
       - zod
 
-  '@n8n/workflow-sdk@1.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@n8n/workflow-sdk@1.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@dagrejs/dagre': 1.1.8
-      '@n8n/constants': 1.3.1
-      '@n8n/utils': 2.4.1
-      '@n8n/workflow-engine-check': 0.3.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/constants': 1.4.0
+      '@n8n/utils': 2.5.0
+      '@n8n/workflow-engine-check': 0.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       acorn: 8.14.0
       lodash: 4.18.1
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       uuid: 11.1.1
       zod: 3.25.76
     transitivePeerDependencies:
@@ -6267,7 +6223,7 @@ snapshots:
     dependencies:
       '@sentry/core': 11.8.0
       dotenv: 17.4.2
-      glob: 14.0.6
+      glob: 14.0.7
       magic-string: 1.4.5
       oxc-parser: 0.152.0
       sentry: 0.45.0
@@ -6281,7 +6237,7 @@ snapshots:
     dependencies:
       '@sentry/conventions': 0.27.0
 
-  '@sentry/node-cpu-profiler@2.4.4':
+  '@sentry/node-cpu-profiler@2.4.6':
     dependencies:
       detect-libc: 2.1.2
       node-abi: 3.104.0
@@ -6325,7 +6281,7 @@ snapshots:
     dependencies:
       '@sentry/core': 11.8.0
       '@sentry/node': 11.8.0(rollup@4.64.9)
-      '@sentry/node-cpu-profiler': 2.4.4
+      '@sentry/node-cpu-profiler': 2.4.6
     transitivePeerDependencies:
       - '@babel/core'
       - rollup
@@ -6344,59 +6300,59 @@ snapshots:
 
   '@smithy/config-resolver@4.7.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
-  '@smithy/core@3.41.1':
+  '@smithy/core@3.42.0':
     dependencies:
-      '@smithy/types': 4.20.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@smithy/credential-provider-imds@4.5.2':
+  '@smithy/credential-provider-imds@4.6.0':
     dependencies:
-      '@smithy/core': 3.41.1
-      '@smithy/types': 4.20.0
+      '@smithy/core': 3.42.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/eventstream-serde-browser@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/eventstream-serde-config-resolver@4.6.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/eventstream-serde-node@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/fetch-http-handler@5.8.1':
     dependencies:
-      '@smithy/core': 3.41.1
-      '@smithy/types': 4.20.0
+      '@smithy/core': 3.42.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/hash-blob-browser@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/hash-node@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/hash-stream-node@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/invalid-dependency@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/is-array-buffer@2.2.0':
@@ -6405,99 +6361,99 @@ snapshots:
 
   '@smithy/is-array-buffer@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/md5-js@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/middleware-content-length@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/middleware-endpoint@4.7.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/middleware-retry@4.8.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/middleware-serde@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/middleware-stack@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/node-config-provider@4.6.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/node-http-handler@4.14.2':
     dependencies:
-      '@smithy/core': 3.41.1
-      '@smithy/types': 4.20.0
+      '@smithy/core': 3.42.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/property-provider@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/protocol-http@5.6.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/shared-ini-file-loader@4.7.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
-  '@smithy/signature-v4@5.7.5':
+  '@smithy/signature-v4@5.7.6':
     dependencies:
-      '@smithy/core': 3.41.1
-      '@smithy/types': 4.20.0
+      '@smithy/core': 3.42.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/smithy-client@4.15.2':
     dependencies:
-      '@smithy/core': 3.41.1
-      '@smithy/types': 4.20.0
+      '@smithy/core': 3.42.0
+      '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@smithy/types@4.20.0':
+  '@smithy/types@4.21.0':
     dependencies:
       tslib: 2.9.1
 
   '@smithy/url-parser@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-base64@4.6.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-body-length-browser@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-body-length-node@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-buffer-from@2.2.0':
@@ -6507,37 +6463,37 @@ snapshots:
 
   '@smithy/util-config-provider@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-defaults-mode-browser@4.6.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-defaults-mode-node@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-endpoints@3.7.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-middleware@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-retry@4.6.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-stream@4.8.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-utf8@2.3.0':
@@ -6547,12 +6503,12 @@ snapshots:
 
   '@smithy/util-utf8@4.5.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@smithy/util-waiter@4.6.2':
     dependencies:
-      '@smithy/core': 3.41.1
+      '@smithy/core': 3.42.0
       tslib: 2.9.1
 
   '@so-ric/colorspace@1.1.6':
@@ -6861,7 +6817,7 @@ snapshots:
     dependencies:
       '@types/node': 25.9.12
       flatbuffers: 25.9.23
-      json-with-bigint: 3.5.12
+      json-with-bigint: 3.5.13
       tslib: 2.9.1
 
   archiver-utils@5.0.2:
@@ -7556,6 +7512,12 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.0
 
+  glob@14.0.7:
+    dependencies:
+      minimatch: 11.0.10
+      minipass: 7.1.3
+      path-scurry: 3.0.3
+
   gopd@1.2.0: {}
 
   graceful-fs@4.2.12: {}
@@ -7733,7 +7695,7 @@ snapshots:
 
   json-stable-stringify-without-jsonify@1.0.1: {}
 
-  json-with-bigint@3.5.12: {}
+  json-with-bigint@3.5.13: {}
 
   jsonc-parser@3.3.1: {}
 
@@ -7771,7 +7733,7 @@ snapshots:
 
   kuler@2.0.0: {}
 
-  langsmith@0.14.0(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0)):
+  langsmith@0.14.5(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0)):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
@@ -7779,7 +7741,7 @@ snapshots:
       '@opentelemetry/exporter-trace-otlp-proto': 0.222.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.10.0)
 
-  langsmith@0.14.0(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1)):
+  langsmith@0.14.5(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1)):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
@@ -7900,7 +7862,7 @@ snapshots:
 
   long@5.3.2: {}
 
-  lru-cache@11.5.3: {}
+  lru-cache@11.5.4: {}
 
   lru-cache@9.1.2: {}
 
@@ -8029,20 +7991,20 @@ snapshots:
       object-assign: 4.1.1
       thenify-all: 1.6.0
 
-  n8n-core@3.4.1(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(debug@4.4.3(supports-color@8.1.1))(rollup@4.64.9)(supports-color@8.1.1)(zod@3.25.76):
+  n8n-core@3.5.3(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(debug@4.4.3(supports-color@8.1.1))(rollup@4.64.9)(supports-color@8.1.1)(zod@3.25.76):
     dependencies:
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))
-      '@n8n/backend-common': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/backend-network': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@n8n/blob-storage': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@n8n/client-oauth2': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@n8n/config': 3.4.1
-      '@n8n/constants': 1.3.1
-      '@n8n/decorators': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/di': 1.3.0
-      '@n8n/errors': 1.3.0
-      '@n8n/utils': 2.4.1
-      '@n8n/workflow-sdk': 1.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/backend-common': 2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/backend-network': 2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/blob-storage': 2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/client-oauth2': 2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/config': 3.5.1
+      '@n8n/constants': 1.4.0
+      '@n8n/decorators': 2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/di': 1.4.0
+      '@n8n/errors': 1.4.0
+      '@n8n/utils': 2.5.0
+      '@n8n/workflow-sdk': 1.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/core': 2.10.0(@opentelemetry/api@1.9.1)
       '@sentry/core': 11.8.0
@@ -8060,7 +8022,7 @@ snapshots:
       luxon: 3.7.2
       mime-types: 3.0.2
       ms: 2.1.3
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       nanoid: 3.3.18
       oauth-1.0a: 2.2.6
       p-cancelable: 2.1.1
@@ -8071,6 +8033,7 @@ snapshots:
       zod: 3.25.76
     transitivePeerDependencies:
       - '@babel/core'
+      - '@modelcontextprotocol/sdk'
       - '@opentelemetry/exporter-trace-otlp-proto'
       - '@opentelemetry/sdk-trace-base'
       - aws-crt
@@ -8081,20 +8044,20 @@ snapshots:
       - webpack
       - ws
 
-  n8n-core@3.4.1(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@8.1.1))(rollup@4.64.9)(supports-color@8.1.1)(zod@3.25.76):
+  n8n-core@3.5.3(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@8.1.1))(rollup@4.64.9)(supports-color@8.1.1)(zod@3.25.76):
     dependencies:
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))
-      '@n8n/backend-common': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/backend-network': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@n8n/blob-storage': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@n8n/client-oauth2': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@n8n/config': 3.4.1
-      '@n8n/constants': 1.3.1
-      '@n8n/decorators': 2.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
-      '@n8n/di': 1.3.0
-      '@n8n/errors': 1.3.0
-      '@n8n/utils': 2.4.1
-      '@n8n/workflow-sdk': 1.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/backend-common': 2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/backend-network': 2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/blob-storage': 2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/client-oauth2': 2.5.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@n8n/config': 3.5.1
+      '@n8n/constants': 1.4.0
+      '@n8n/decorators': 2.5.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      '@n8n/di': 1.4.0
+      '@n8n/errors': 1.4.0
+      '@n8n/utils': 2.5.0
+      '@n8n/workflow-sdk': 1.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/core': 2.10.0(@opentelemetry/api@1.9.1)
       '@sentry/core': 11.8.0
@@ -8112,7 +8075,7 @@ snapshots:
       luxon: 3.7.2
       mime-types: 3.0.2
       ms: 2.1.3
-      n8n-workflow: 3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
+      n8n-workflow: 3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76)
       nanoid: 3.3.18
       oauth-1.0a: 2.2.6
       p-cancelable: 2.1.1
@@ -8123,6 +8086,7 @@ snapshots:
       zod: 3.25.76
     transitivePeerDependencies:
       - '@babel/core'
+      - '@modelcontextprotocol/sdk'
       - '@opentelemetry/exporter-trace-otlp-proto'
       - '@opentelemetry/sdk-trace-base'
       - aws-crt
@@ -8133,46 +8097,14 @@ snapshots:
       - webpack
       - ws
 
-  n8n-workflow@2.50.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76):
+  n8n-workflow@3.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76):
     dependencies:
       '@codemirror/autocomplete': 6.20.0
-      '@n8n/constants': 0.46.0
-      '@n8n/errors': 0.17.0
-      '@n8n/expression-runtime': 0.41.1
-      '@n8n/tournament': 1.17.0
-      '@n8n/utils': 1.57.0
-      ast-types: 0.16.1
-      axios: 1.20.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      esprima-next: 5.8.4
-      form-data: 4.0.6
-      generate-schema: 2.6.0
-      jmespath: 0.16.0
-      js-base64: 3.7.8
-      json-schema: 0.4.0
-      jsonrepair: 3.13.2
-      jssha: 3.3.1
-      lodash: 4.18.1
-      luxon: 3.7.2
-      md5: 2.3.0
-      recast: 0.22.0
-      ssh2: 1.15.0
-      title-case: 3.0.3
-      transliteration: 2.3.5
-      uuid: 11.1.1
-      xml2js: 0.6.2
-      zod: 3.25.76
-    transitivePeerDependencies:
-      - debug
-      - supports-color
-
-  n8n-workflow@3.4.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(zod@3.25.76):
-    dependencies:
-      '@codemirror/autocomplete': 6.20.0
-      '@n8n/constants': 1.3.1
-      '@n8n/errors': 1.3.0
-      '@n8n/expression-runtime': 1.4.1
-      '@n8n/tournament': 2.4.0
-      '@n8n/utils': 2.4.1
+      '@n8n/constants': 1.4.0
+      '@n8n/errors': 1.4.0
+      '@n8n/expression-runtime': 1.5.1
+      '@n8n/tournament': 2.5.0
+      '@n8n/utils': 2.5.0
       ast-types: 0.16.1
       axios: 1.20.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       esprima-next: 5.8.4
@@ -8325,7 +8257,12 @@ snapshots:
 
   path-scurry@3.0.0:
     dependencies:
-      lru-cache: 11.5.3
+      lru-cache: 11.5.4
+      minipass: 7.1.3
+
+  path-scurry@3.0.3:
+    dependencies:
+      lru-cache: 11.5.4
       minipass: 7.1.3
 
   path-to-regexp@6.3.0:
@@ -8976,7 +8913,7 @@ snapshots:
 
   undici-types@7.24.6: {}
 
-  undici@7.30.2: {}
+  undici@7.30.5: {}
 
   undici@8.13.0: {}
 
