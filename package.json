@@ -4,7 +4,7 @@
   "private": true,
   "description": "Testing and observability toolkit for n8n custom nodes and workflows",
   "license": "MIT",
-  "packageManager": "pnpm@11.22.0",
+  "packageManager": "pnpm@11.29.0",
   "engines": {
     "node": ">=22.22",
     "pnpm": ">=11"
