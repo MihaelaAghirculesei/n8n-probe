@@ -175,7 +175,11 @@ The main branch must stay green. Two rules make that structural, and
    protection cannot silently rot when the job list changes.
 
 Third-party tools pulled in CI (e.g. `actionlint`) are pinned to a version and
-checksum-verified, never `@latest` or an unpinned install script.
+checksum-verified, never `@latest` or an unpinned install script. The same goes
+for GitHub Actions: every `uses:` names a full commit SHA with the release as a
+`# vX.Y.Z` comment, which Dependabot keeps current — a tag can be repointed,
+and the release job holds the publish token. The `guards` job enforces this
+too (rule 3 in the script).
 
 The live ruleset is code in `.github/rulesets/main.json`. Change that file
 first, then apply it:
