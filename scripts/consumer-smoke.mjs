@@ -24,10 +24,17 @@ const consumer = join(scratch, 'consumer');
 
 function run(command, args, cwd) {
   console.log(`\n$ ${command} ${args.join(' ')}`);
-  // pnpm is a .cmd shim on Windows, which needs a shell; quote what has spaces.
-  const windows = process.platform === 'win32';
-  const quoted = windows ? args.map((arg) => (/\s/.test(arg) ? `"${arg}"` : arg)) : args;
-  const result = spawnSync(command, quoted, { cwd, stdio: 'inherit', shell: windows });
+  // pnpm is a .cmd shim on Windows, which needs a shell. Hand the shell one
+  // command line, quoting what has spaces: args plus `shell: true` is
+  // deprecated (DEP0190), because Node would only concatenate them.
+  const result =
+    process.platform === 'win32'
+      ? spawnSync([command, ...args].map((arg) => (/\s/.test(arg) ? `"${arg}"` : arg)).join(' '), {
+          cwd,
+          stdio: 'inherit',
+          shell: true,
+        })
+      : spawnSync(command, args, { cwd, stdio: 'inherit' });
   if (result.status !== 0) {
     throw new Error(`${command} ${args.join(' ')} exited with ${result.status ?? result.signal}`);
   }
