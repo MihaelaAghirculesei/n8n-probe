@@ -40,7 +40,7 @@ export interface N8nInstance {
 }
 
 /** Last release the full tier was verified against. Override with `image`. */
-export const DEFAULT_N8N_IMAGE = 'n8nio/n8n:2.41.7';
+export const DEFAULT_N8N_IMAGE = 'n8nio/n8n:2.49.9';
 
 const N8N_HOME = '/home/node/.n8n';
 const STAGING_DIR = '/opt/n8n-probe';

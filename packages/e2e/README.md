@@ -82,7 +82,7 @@ it('runs in a real n8n', async () => {
     whose `n8n.nodes` lists the node files, plus what its `files` field names,
     default `dist`). Runtime dependencies are not installed — bundle them.
   - `image` — defaults to `DEFAULT_N8N_IMAGE`, the release this tier was last
-    verified against (`n8nio/n8n:2.41.7`).
+    verified against (`n8nio/n8n:2.49.9`).
   - `env` — extra environment variables for n8n.
   - `runTimeoutMs` — bound for one run (default 120 000). After a timeout the
     instance rejects further runs (the timed-out n8n process may still be

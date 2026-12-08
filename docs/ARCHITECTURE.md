@@ -377,7 +377,7 @@ Probing `n8nio/n8n` 2.37–2.41 by hand settled the open questions:
 
 **Decision.** `startN8nInstance({ nodePackages, image, env, runTimeoutMs })` →
 `{ run, stop }`, plus the one-shot `runWorkflowInFullInstance`. The default
-image is pinned (`DEFAULT_N8N_IMAGE`, `n8nio/n8n:2.41.7`) — the CLI output
+image is pinned (`DEFAULT_N8N_IMAGE`, `n8nio/n8n:2.49.9`) — the CLI output
 format and the community-package layout are n8n internals, and a moving
 `latest` would make the nightly fail for reasons unrelated to the change under
 test. Bare node types are rejected before a container starts. `testcontainers`
