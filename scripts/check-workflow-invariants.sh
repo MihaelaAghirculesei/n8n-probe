@@ -28,4 +28,15 @@ if [ "$required" != "ci" ]; then
   status=1
 fi
 
+# Rule 3: every third-party action, in every workflow, is pinned to a full
+# commit SHA (Dependabot keeps the SHA and its `# vX.Y.Z` comment current). A
+# tag is mutable: whoever controls the action's repository can repoint it, and
+# the release workflow runs with the npm publish token. Local actions (./...)
+# are exempt.
+if grep -nE '^[[:space:]-]*uses:[[:space:]]*[^.[:space:]][^@[:space:]]*@' .github/workflows/*.yml |
+  grep -vE '@[0-9a-f]{40}([[:space:]]|$)'; then
+  echo "::error::Rule 3 violated: an action above is not pinned to a full commit SHA. See AGENTS.md > CI rules."
+  status=1
+fi
+
 exit "$status"
