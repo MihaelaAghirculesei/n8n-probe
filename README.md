@@ -91,9 +91,9 @@ re-resolves the n8n packages to the oldest supported release and to the current
 | `n8n-workflow` (peer)            | `^2.16.0 \|\| ^3.0.0`             | 2.16.0, 2.48.3 (`stable`), 3.2 |
 | `n8n-core` (peer, `e2e`)         | `^2.16.0 \|\| ^3.0.0`             | 2.16.0, 2.48.3 (`stable`), 3.2 |
 | `n8nio/n8n` image (full tier)    | pinned default, override per run  | 2.49.9                         |
-| Vitest (peer)                    | `^4.0.0 \|\| ^5.0.0`              | 4.1, 5.0                       |
+| Vitest (peer)                    | `^4.0.0 \|\| ^5.0.0`              | 4.1, 5.1                       |
 | `msw` (peer, `mock-http`)        | `^3.0.0`                          | 3.0                            |
-| `testcontainers` (optional peer) | `^12.0.0` — only for Docker tiers | 12.1                           |
+| `testcontainers` (optional peer) | `^12.0.0` — only for Docker tiers | 12.2                           |
 
 **Node styles:** programmatic nodes (an explicit `execute()`) are fully
 supported. Declarative/routing nodes are not yet — `executeNode` rejects them
