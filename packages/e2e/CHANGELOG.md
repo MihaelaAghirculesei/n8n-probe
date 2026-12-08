@@ -1,5 +1,11 @@
 # @n8n-probe/e2e
 
+## 0.2.3
+
+### Patch Changes
+
+- 83d7fb2: The full-instance tier now defaults to `n8nio/n8n:2.49.9`, the current n8n `stable` release, instead of 2.41.7. Pass `image` to keep testing against an older release.
+
 ## 0.2.2
 
 ### Patch Changes
