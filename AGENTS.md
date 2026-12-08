@@ -38,9 +38,11 @@ the relevant ADR first.
 
 ### Runtime
 
-- **Node.js `>=22.22 <25`.** n8n supports Node `20.19`–`24.x`; `@n8n/node-cli`
-  needs `>=22.22`. Develop and pin CI's primary job on **Node 22 LTS**; also
-  test on Node 24.
+- **Node.js `>=22.22 <27`.** n8n itself requires Node `>=24` since 2.36, but
+  node authors still build and test on 22. Develop and pin CI's primary job on
+  **Node 22**, the floor; also test on Node 24 and 26 (the current LTS). Node 22
+  reaches end-of-life on 2027-04-30 — raise the floor to 24 then, in a minor
+  release.
 - **pnpm** — this is a pnpm workspace. Use the version in `packageManager`
   (`pnpm@11.22.0`). Never `npm install` or `yarn` here.
 
@@ -193,11 +195,11 @@ first, then apply it:
    package `README.md`.
 3. `docs/PLAN.md` checkbox ticked; `docs/ARCHITECTURE.md` / ADRs updated if a
    decision changed; a changeset added if a published package changed.
-4. CI green on Node 22 and 24. The full E2E tier is **not** required per PR.
+4. CI green on Node 22, 24 and 26. The full E2E tier is **not** required per PR.
 
 ## Definition of Done (v1 / `0.1.0`)
 
-- `pnpm install --frozen-lockfile` green in CI on Node 22 and 24.
+- `pnpm install --frozen-lockfile` green in CI on Node 22, 24 and 26.
 - The toolkit is dogfooded on `apps/example-node` across all four pillars
   (unit, e2e fast + full, tracing/metrics).
 - The package `exports`/`types`/`main` are verified by installing a
@@ -219,7 +221,7 @@ roadmap in `docs/PLAN.md` now puts adoption ahead of new scope: declarative
 nodes and full-tier credentials wait for demand (ADR-0005), so day-to-day work
 is dependency and n8n-compatibility upkeep.
 
-The `ci` gate is `guards` + `build` (Node 22/24) + `consumer` (the packed
+The `ci` gate is `guards` + `build` (Node 22/24/26) + `consumer` (the packed
 tarballs installed into a project outside the workspace —
 `scripts/consumer-smoke.mjs`; run it locally after `pnpm build` when you touch
 `exports`, dependencies or build config). CI jobs outside the `ci` gate, both
