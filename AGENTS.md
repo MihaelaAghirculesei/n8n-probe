@@ -44,7 +44,7 @@ the relevant ADR first.
   reaches end-of-life on 2027-04-30 — raise the floor to 24 then, in a minor
   release.
 - **pnpm** — this is a pnpm workspace. Use the version in `packageManager`
-  (`pnpm@11.22.0`). Never `npm install` or `yarn` here.
+  (`pnpm@11.29.0`). Never `npm install` or `yarn` here.
 
 ### Language / toolchain
 
