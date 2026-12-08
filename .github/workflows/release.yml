@@ -43,8 +43,10 @@ jobs:
       - run: pnpm install --frozen-lockfile
 
       # Trusted Publishing (OIDC) needs a recent npm CLI; the version bundled
-      # with a given Node release isn't guaranteed to be new enough.
-      - run: npm install -g npm@latest
+      # with a given Node release isn't guaranteed to be new enough. Pinned to a
+      # major, not `latest`: this job holds the publish token, so a new npm major
+      # must arrive as a reviewed change, not on the next release by surprise.
+      - run: npm install -g npm@12
 
       - run: pnpm build
 
