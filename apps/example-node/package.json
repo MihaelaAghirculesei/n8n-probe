@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@opentelemetry/api": "^1.10.0",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "n8n-workflow": "^3.5.3",
     "tsup": "^9.0.0",
     "typescript": "~5.9.3",
