@@ -58,9 +58,9 @@
   },
   "devDependencies": {
     "@n8n-probe/core": "workspace:*",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^4.1.12",
-    "msw": "^3.0.9",
+    "msw": "^3.0.10",
     "n8n-nodes-probe-example": "workspace:*",
     "n8n-workflow": "^3.5.3",
     "testcontainers": "^12.2.2",

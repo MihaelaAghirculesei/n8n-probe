@@ -60,7 +60,7 @@
   },
   "devDependencies": {
     "@n8n-probe/mock-http": "workspace:*",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^4.1.12",
     "n8n-core": "^3.5.6",
     "n8n-nodes-probe-example": "workspace:*",
