@@ -1,7 +1,8 @@
 import { randomUUID } from 'node:crypto';
+import { createRequire } from 'node:module';
 
 import { ExecutionLifecycleHooks, WorkflowExecute } from 'n8n-core';
-import { Workflow } from 'n8n-workflow';
+import { Expression, Workflow } from 'n8n-workflow';
 import type {
   ICredentialDataDecryptedObject,
   ICredentialsHelper,
@@ -103,6 +104,36 @@ function resolveStartNodeName(definition: WorkflowDefinition, requested?: string
   return start.name;
 }
 
+/** The static hook n8n-workflow 2.50.15+ and 3.7+ expose; absent before. */
+interface LegacyEvaluatorRegistry {
+  registerLegacyEvaluator?: (tournamentClass: unknown) => void;
+}
+
+let legacyEvaluatorRegistered = false;
+
+/**
+ * Since n8n-workflow 2.50.15 / 3.7 the expression engine no longer builds its
+ * evaluator itself: the host must call `Expression.registerLegacyEvaluator()`
+ * with `@n8n/tournament` at startup, as the n8n server does, or every `={{ }}`
+ * parameter fails with "The legacy expression evaluator is not registered".
+ * The in-process runner is that host here. The class is loaded from
+ * n8n-workflow's own dependency, so its version always matches the engine and
+ * the consumer needs no extra install. Older n8n-workflow versions lack the
+ * hook and keep their built-in evaluator.
+ */
+function ensureLegacyEvaluator(): void {
+  if (legacyEvaluatorRegistered) return;
+  const registry = Expression as unknown as LegacyEvaluatorRegistry;
+  if (typeof registry.registerLegacyEvaluator === 'function') {
+    const n8nWorkflowEntry = createRequire(import.meta.url).resolve('n8n-workflow');
+    const { Tournament } = createRequire(n8nWorkflowEntry)('@n8n/tournament') as {
+      Tournament: unknown;
+    };
+    registry.registerLegacyEvaluator(Tournament);
+  }
+  legacyEvaluatorRegistered = true;
+}
+
 /** Minimal `IWorkflowExecuteAdditionalData` the in-process engine needs. */
 function createAdditionalData(
   workflowDefinition: WorkflowDefinition,
@@ -147,6 +178,7 @@ export async function runWorkflow(
 ): Promise<IRun> {
   // Resolved first: a structural mistake should not surface as a node-type error.
   const startNodeName = resolveStartNodeName(workflowDefinition, options.startNode);
+  ensureLegacyEvaluator();
 
   const workflow = new Workflow({
     id: workflowDefinition.id,
