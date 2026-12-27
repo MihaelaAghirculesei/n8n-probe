@@ -2,7 +2,7 @@ import { createRequire } from 'node:module';
 
 import { Expression } from 'n8n-workflow';
 
-/** The static hook n8n-workflow 2.50.15+ and 3.7+ expose; absent before. */
+/** The static hook n8n-workflow 2.50.11+ and 3.7+ expose; absent before. */
 export interface LegacyEvaluatorRegistry {
   registerLegacyEvaluator?: (tournamentClass: unknown) => void;
 }
@@ -23,7 +23,7 @@ export function loadTournament(): unknown {
 /**
  * Builds a once-per-process set-up of n8n's legacy expression evaluator.
  *
- * Since n8n-workflow 2.50.15 / 3.7 the expression engine no longer builds its
+ * Since n8n-workflow 2.50.11 / 3.7 the expression engine no longer builds its
  * evaluator itself: the host must call `Expression.registerLegacyEvaluator()`
  * with `@n8n/tournament` at startup, as the n8n server does, or every `={{ }}`
  * parameter fails with "The legacy expression evaluator is not registered".

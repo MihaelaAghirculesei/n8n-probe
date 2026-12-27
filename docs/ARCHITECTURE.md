@@ -418,7 +418,7 @@ a capability the in-process runner already provides correctly.
 **Consequences.** A test that passed by accident on a raw expression string now
 fails with an actionable message (breaking for that test, hence a `minor`
 bump). `core` stays a pure mock with no runtime coupling to n8n's evaluator.
-Since `n8n-workflow` 2.50.15 / 3.7 the host must call
+Since `n8n-workflow` 2.50.11 / 3.7 the host must call
 `Expression.registerLegacyEvaluator()`; `e2e`'s runner, the host in a test,
 does so once per process with `n8n-workflow`'s own `@n8n/tournament`, and skips
 it on older versions that lack the hook.
