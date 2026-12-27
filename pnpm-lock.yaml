@@ -11,6 +11,7 @@ overrides:
   minimatch@<11.0.10: ^11.0.10
   cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
   fast-xml-parser@<5.12.0: ^5.12.0
+  semver@>=7.0.0 <7.8.6: ^7.8.6
 
 importers:
 
@@ -3786,11 +3787,6 @@ packages:
     resolution: {integrity: sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==}
     engines: {node: '>=11.0.0'}
 
-  semver@7.7.3:
-    resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -5615,7 +5611,7 @@ snapshots:
       '@n8n/constants': 1.5.1
       jssha: 3.3.1
       nanoid: 3.3.18
-      semver: 7.7.3
+      semver: 7.8.6
 
   '@n8n/workflow-engine-check@0.6.3(supports-color@8.1.1)(zod@4.6.7)':
     dependencies:
@@ -8540,8 +8536,6 @@ snapshots:
   safer-buffer@2.1.2: {}
 
   sax@1.6.1: {}
-
-  semver@7.7.3: {}
 
   semver@7.8.6: {}
 
