@@ -26,7 +26,7 @@ getNodeOutput(run, 'Up').map((i) => i.json); // [{ name: 'ADA' }]
 - **`runWorkflow(definition, options?)`** — executes in-process via
   `n8n-workflow` / `n8n-core`. No server, no database. Returns n8n's `IRun`.
   Node parameters holding n8n expressions (`'={{ $json.id }}'`) are evaluated by
-  n8n's own engine. From `n8n-workflow` 2.50.15 / 3.7, which leave registering
+  n8n's own engine. From `n8n-workflow` 2.50.11 / 3.7, which leave registering
   that engine's evaluator to the host, `runWorkflow` registers it the way the
   n8n server does at startup, with the `@n8n/tournament` copy `n8n-workflow`
   itself depends on; nothing extra to install. Options:
