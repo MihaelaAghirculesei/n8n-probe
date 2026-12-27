@@ -45,3 +45,6 @@ overrides:
   # GHSA-474x-hrwr-fgx4 via the AWS SDK under n8n-core: quadratic CPU on unterminated
   # stop-node tags, fixed in 5.12.0. The SDK still pins older versions exactly.
   'fast-xml-parser@<5.12.0': '^5.12.0'
+  # GHSA-rfgr-cjwv-66j6 via @n8n/utils under the n8n dev packages, fixed in 7.8.6.
+  # @n8n/utils pins 7.7.3 exactly, so Dependabot cannot update it.
+  'semver@>=7.0.0 <7.8.6': '^7.8.6'
