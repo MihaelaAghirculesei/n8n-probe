@@ -36,10 +36,11 @@ overrides:
   # 8.2.4. The vitest peer
   # keeps pnpm on 8.2.2 even though vitest's own range allows the fix.
   'vite@>=8.0.0 <8.2.4': '^8.2.4'
-  # GHSA-3g3m-2fjr-6pw4 (glob), GHSA-g3hv-75wg-m249 and GHSA-p9q2-3w37-w9wr (minimatch)
-  # via the n8n dev packages and tooling.
+  # glob: GHSA-3g3m-2fjr-6pw4, GHSA-hp5p-9wvv-f553, GHSA-c2rc-mfgr-7g6v and
+  # GHSA-ph72-6qx5-m2gq (fixed only in 15.0.5). minimatch: GHSA-g3hv-75wg-m249 and
+  # GHSA-p9q2-3w37-w9wr. Both come via the n8n dev packages and tooling.
   # Their parents still ask for older majors, so Dependabot cannot update these.
-  'glob@>=9.0.0 <14.0.2': '^14.0.2'
+  'glob@>=9.0.0 <15.0.5': '^15.0.5'
   'minimatch@<11.0.25': '^11.0.25'
   # GHSA-w3gc-668g-rf8f via eslint (Windows command injection), fixed in 7.1.1.
   'cross-spawn@>=7.0.0 <7.1.1': '^7.1.1'
